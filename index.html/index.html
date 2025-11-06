@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viesnīcas rezervāciju sistēma</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  
+  <link rel="stylesheet" href="/index.html/style.css">
+  <link rel="stylesheet" href="/index.html/main.css">
+  <link rel="stylesheet" href="/index.html/main.css">
+  <link rel="stylesheet" href="/index.html/cards.css">
+  <link rel="stylesheet" href="/index.html/contact.css">
+  <link rel="stylesheet" href="/index.html/footer.css">
+  <link rel="stylesheet" href="/index.html/theme.css">
+  
+</head>
+<body>
+
+  <nav>
+    <div class="logo">ManasViesnīcas</div>  
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#">Sākums</a></li>
+      <li class="dropdown">
+        <a href="#" class="dropbtn">Pakalpojumi <i class="fas fa-caret-down"></i></a>
+        <div class="dropdown-content">
+          <a href="#">SPA</a>
+          <a href="#">Restorāns</a>
+          <a href="#">Telpu noma</a>
+        </div>
+      </li>
+      <li><a href="#">Par mums</a></li>
+      <li><a href="#contact">Sazinies</a></li>
+    </ul>
+
+    <div class="nav-right-actions">
+      <button id="createCardBtn" class="create-btn">Izveidot jaunu</button>
+      
+      <div class="search-bar">
+        <input type="text" id="navSearchInput" placeholder="Meklēt..."> 
+        <button><i class="fas fa-search"></i></button>
+      </div>
+      
+      <div class="menu-toggle" id="menuToggle">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </nav>
+  
+  <header>
+    <h1 class="main-title">Viesnīcas rezervāciju sistēma</h1>
+  </header>
+
+  <main>
+    <div class="content">
+      <h2>Rezervē savu mīļāko numuriņu.</h2>
+      <p>Laipni lūdzam mūsu viesnīcā! Šeit Jūs varat veikt rezervācijas un apskatīt iepriekšējās (vecās) rezervācijas.</p>
+      <img src="/img/16256-116580-m31587641.jpg" alt="Viesnīcas attēls" class="hotel-image">
+    </div>
+
+    <aside>
+      <h3>Saistītie pakalpojumi</h3>
+      <ul>
+        <li>SPA pakalpojumi</li>
+        <li>Restorāns</li>
+        <li>Trenažieru zāle</li>
+      </ul>
+    </aside>
+  </main>
+
+  <section class="search-section">
+    <input type="text" id="searchInput" placeholder="Filtrēt numuriņus pēc nosaukuma...">
+  </section>
+
+  <section class="cards" id="offers">
+    </section>
+  
+  <section class="contact-section" id="contact">
+    <h2>Sazinies ar mums</h2>
+    <form id="contactForm">
+      <label for="name">Vārds:</label>
+      <input type="text" id="name" placeholder="Tavs vārds" required>
+  
+      <label for="email">E-pasts:</label>
+      <input type="email" id="email" placeholder="Tavs e-pasts" required>
+  
+      <label for="message">Ziņojums:</label>
+      <textarea id="message" rows="4" placeholder="Tava ziņa..." required></textarea>
+  
+      <button type="submit">Nosūtīt</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+  
+
+  <div id="popup" class="modal"> 
+    <div class="modal-content">
+      <span class="close" data-target="popup">&times;</span> 
+      <h2 id="popup-room-title">Rezervācija</h2>
+      <form id="reservationForm">
+        <label>Vārds, Uzvārds:</label>
+        <input type="text" required>
+        <label>Ierašanās datums:</label>
+        <input type="date" required>
+        <label>Izrakstīšanās datums:</label>
+        <input type="date" required>
+        <button type="submit">Apstiprināt rezervāciju</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="cardEditorPopup" class="modal">
+    <div class="modal-content">
+      <span class="close" data-target="cardEditorPopup">&times;</span>
+      <h2 id="editor-title">Izveidot jaunu kartīti</h2>
+      <form id="cardEditorForm">
+        <input type="hidden" id="cardId"> 
+        <label for="cardTitle">Virsraksts:</label>
+        <input type="text" id="cardTitle" placeholder="Numuriņa nosaukums" required>
+
+        <label for="cardDesc">Apraksts:</label>
+        <textarea id="cardDesc" rows="3" placeholder="Īss apraksts" required></textarea>
+
+        <label for="cardImg">Attēla URL:</label>
+        <input type="url" id="cardImg" placeholder="Attēla adrese (/img/mans_attels.jpg)" required>
+
+        <button type="submit" id="editorSubmitBtn">Saglabāt</button>
+      </form>
+    </div>
+  </div>
+
+
+  <button class="theme-toggle" id="themeToggleBtn">
+    </button>
+
+
+  <footer>
+    <p>&copy; 2025 Viesnīca. Visas tiesības aizsargātas.</p>
+    <p>
+      <a href="https://facebook.com" target="_blank">Facebook</a>
+      <a href="https://instagram.com" target="_blank">Instagram</a>
+      <a href="https://twitter.com" target="_blank">Twitter</a>
+    </p>
+  </footer>
+
+  <script src="/index.html/main.js"></script>
+  <script src="/index.html/popup.js"></script>
+  <script src="/index.html/contact.js"></script>
+  <script src="/index.html/search.js"></script>
+  <script src="/index.html/theme.js"></script> 
+  <script src="/index.html/cars-crud.js"></script> 
+</body>
+</html>

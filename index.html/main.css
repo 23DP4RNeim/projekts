@@ -1,0 +1,200 @@
+/* ================== GLOBAL ================== */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #111;
+  color: #eee;
+  line-height: 1.6;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* ================== HEADER ================== */
+.page-header {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(90deg, rgba(0,229,255,0.1), rgba(255,0,127,0.1));
+  border-bottom: 2px solid rgba(0,229,255,0.3);
+  box-shadow: 0 4px 15px rgba(0,229,255,0.2);
+  transition: all 0.4s ease;
+}
+
+.main-title {
+  margin: 0;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #00e5ff;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px rgba(0,229,255,0.5);
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.main-title:hover {
+  color: #ff4081;
+  text-shadow: 0 0 15px rgba(255,0,127,0.7);
+}
+
+/* --- Light Mode Header --- */
+body.light-mode .page-header {
+  background: linear-gradient(90deg, rgba(0,179,255,0.2), rgba(255,95,162,0.2));
+  border-bottom: 2px solid rgba(0,179,255,0.3);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+body.light-mode .main-title {
+  color: #00b3ff;
+  text-shadow: none;
+}
+
+body.light-mode .main-title:hover {
+  color: #ff5fa2;
+}
+
+  
+  /* ================== LAYOUT ================== */
+  main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 30px 50px;
+    flex-wrap: wrap;
+  }
+  
+  .content {
+    flex: 2;
+    max-width: 700px;
+    text-align: center;
+  }
+  
+  .main-title {
+    text-align: center;
+    padding: 20px;
+    font-size: 2rem;
+    color: #00e5ff;
+    transition: color 0.3s ease;
+  }
+  
+  .hotel-image {
+    width: 100%;
+    max-width: 700px;
+    display: block;
+    margin: 20px auto 0 auto;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(255,0,127,0.4);
+    transition: transform 0.3s ease;
+  }
+  
+  .hotel-image:hover {
+    transform: scale(1.02);
+  }
+  
+  aside {
+    flex: 1;
+    max-width: 300px;
+    background: #1b1b1b;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,229,255,0.3);
+    color: #ccc;
+    margin-top: 40px;
+    transition: all 0.3s ease;
+  }
+  
+  /* ================== THEME TOGGLE ================== */
+.theme-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, rgba(0,229,255,0.3), rgba(255,0,127,0.3));
+  border: none;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  cursor: pointer;
+  font-size: 1.6rem;
+  color: #fff;
+  z-index: 1000;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(0,229,255,0.4);
+  backdrop-filter: blur(8px);
+}
+
+.theme-toggle:hover {
+  transform: scale(1.1) rotate(10deg);
+  box-shadow: 0 0 20px rgba(255,0,127,0.6);
+}
+
+/* ================== LIGHT MODE ================== */
+body.light-mode {
+  background: #f9f9f9;
+  color: #222;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+body.light-mode nav {
+  background: linear-gradient(90deg, #00b3ff, #ff5fa2);
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+body.light-mode .nav-links a {
+  color: #fff;
+}
+
+body.light-mode .card {
+  background: #fff;
+  color: #222;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+body.light-mode .card h3 {
+  color: #00b3ff;
+}
+
+body.light-mode .contact-section {
+  background: #fff;
+  color: #222;
+  box-shadow: 0 6px 18px rgba(0,179,255,0.3);
+}
+
+body.light-mode footer {
+  background: linear-gradient(90deg, #00b3ff, #ff5fa2);
+  color: #fff;
+}
+
+body.light-mode .search-section {
+  background: #fff;
+  border-color: rgba(0,179,255,0.4);
+}
+
+body.light-mode .search-section input[type="text"] {
+  background: #fafafa;
+  color: #111;
+  border-color: #ddd;
+}
+
+body.light-mode .popup-content {
+  background: #fff;
+  color: #111;
+  border-color: rgba(0,179,255,0.4);
+}
+
+
+
+
+
+  /* ================== RESPONSIVE ================== */
+  @media (max-width: 1024px) {
+    main {
+      padding: 20px 30px;
+      gap: 30px;
+    }
+  }
+  
+  @keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+  }
+  
