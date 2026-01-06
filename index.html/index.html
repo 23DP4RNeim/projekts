@@ -18,39 +18,58 @@
 </head>
 <body>
 
-  <nav>
-    <div class="logo">ManasViesnīcas</div>  
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#">Sākums</a></li>
-      <li class="dropdown">
-        <a href="#" class="dropbtn">Pakalpojumi <i class="fas fa-caret-down"></i></a>
-        <div class="dropdown-content">
-          <a href="#">SPA</a>
-          <a href="#">Restorāns</a>
-          <a href="#">Telpu noma</a>
-        </div>
-      </li>
-      <li><a href="#">Par mums</a></li>
-      <li><a href="#contact">Sazinies</a></li>
-    </ul>
+<!-- FONT AWESOME -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-    <div class="nav-right-actions">
-      <button id="createCardBtn" class="create-btn">Izveidot jaunu</button>
-      
+<nav>
+  <!-- Logo -->
+  <div class="logo">ManasViesnīcas</div>  
+
+  <!-- Navigācija -->
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#">Sākums</a></li>
+
+    <li class="dropdown">
+      <a href="#" class="dropbtn">Pakalpojumi <i class="fas fa-caret-down"></i></a>
+      <div class="dropdown-content">
+        <a href="#">SPA</a>
+        <a href="#">Restorāns</a>
+        <a href="#">Telpu noma</a>
+      </div>
+    </li>
+
+    <li><a href="#">Par mums</a></li>
+    <li><a href="#contact">Sazinies</a></li>
+
+    <!-- Meklētājs un poga mobilajā izvēlnē -->
+    <li class="mobile-only">
       <div class="search-bar">
         <input type="text" id="navSearchInput" placeholder="Meklēt..."> 
         <button><i class="fas fa-search"></i></button>
       </div>
-      
-      <div class="menu-toggle" id="menuToggle">
-        <i class="fas fa-bars"></i>
-      </div>
+    </li>
+    <li class="mobile-only">
+      <button id="createCardBtn" class="create-btn">Izveidot jaunu</button>
+    </li>
+  </ul>
+
+  <!-- Labā puse -->
+  <div class="nav-right-actions">
     </div>
-  </nav>
+   
+
+    <!-- Theme toggle -->
+    <button class="theme-toggle" id="themeToggle">☀️</button>
+
+    <!-- Hamburger menu -->
+    <div class="menu-toggle" id="menuToggle">
+      <i class="fas fa-bars"></i>
+    </div>
+  </div>
+</nav>
+
   
-  <header>
-    <h1 class="main-title">Viesnīcas rezervāciju sistēma</h1>
-  </header>
+    </header>
 
   <main>
     <div class="content">
@@ -150,5 +169,14 @@
   <script src="/index.html/search.js"></script>
   <script src="/index.html/theme.js"></script> 
   <script src="/index.html/cars-crud.js"></script> 
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+  
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+  </script>
+  
 </body>
 </html>
